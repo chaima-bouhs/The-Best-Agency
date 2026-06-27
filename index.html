@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>travel agency</title>
+  </head>
+  <body>
+    <!-- الواجهة -->
+    <div
+      class="h-screen bg-center bg-cover relative"
+      style="
+        background-image:
+          linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+          url(./assets/beatch.jpg);
+      "
+    >
+      <nav
+        class="text-white flex justify-between items-center absolute top-8 right-10 left-10 lg:fixed bg-white/10 rounded-2xl"
+      >
+        <h1 class="text-sm lg:text-3xl font-semibold">
+          <span class="text-sky-500">the Best agency</span>
+        </h1>
+        <ul class="flex gap-5 lg:gap-10 lg:font-semibold">
+          <li class="text-white hover:text-sky-500 cursor-pointer">
+            <a href="#homee">home</a>
+          </li>
+          <li class="text-white hover:text-sky-500 cursor-pointer">
+            <a href="#dest">destination</a>
+          </li>
+          <li class="text-white hover:text-sky-500 cursor-pointer">
+            <a href="#serv">services</a>
+          </li>
+        </ul>
+        <button
+          class="border-3 py-2 px-4 rounded-full text-white border-white hover:text-sky-500 hover:border-sky-500 cursor-pointer m-2"
+        >
+          countact
+        </button>
+      </nav>
+      <div
+        id="homee"
+        class="flex flex-col justify-center items-center h-full text-white gap-10"
+      >
+        <h1 class="text-3xl lg:text-6xl text-center font-semibold">
+          Choose a country for your <br />
+          next adventure
+        </h1>
+        <p>From local escapes to far-flung adventues</p>
+        <div class="relative">
+          <input
+            type="search"
+            name=""
+            id=""
+            class="bg-white text-black outline-none py-3 px-10 rounded-full w-80 lg:w-120"
+            placeholder=" enter your search..."
+            outline-none
+          />
+          <i
+            class="fa-solid fa-arrow-right-long text-white bg-sky-500 p-3 rounded-full absolute right-2 top-1"
+          ></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- destination section -->
+<div class="bg-blue-200">
+    <div id="dest" class="p-10  flex flex-col gap-20">
+      <div class="flex flex-col items-center justify-center text-center gap-3">
+        <h1 class="text-4xl font-semibold">destination</h1>
+        <p>try a variety of benifts when using our services.</p>
+      </div>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+      >
+        <div class="flex flex-col bg-sky-150 shadow-xl rounded-3xl">
+          <div>
+            <img
+              src="./assets/turkey.jpg"
+              alt="city"
+              class="h-70 w-full object-cover rounded-t-3xl"
+            />
+          </div>
+          <div class="p-4">
+            <div>
+              <h2 class="font-bold">tureky</h2>
+              <p><span class="font-semibold">246$</span> /person</p>
+            </div>
+            <br />
+            <div class="flex justify-between">
+              <p><i class="fa-regular fa-clock text-sky-700"></i> 15 days</p>
+              <button
+                class="bg-sky-500 px-3 rounded-full text-white hover:text-sky-500 hover:bg-white cursor-pointer"
+              >
+                book now <i class="fa-solid fa-arrow-right-long"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col bg-sky-150 shadow-xl rounded-3xl">
+          <div>
+            <img
+              src="./assets/tunsia.jpg"
+              alt="tunsia"
+              class="h-70 w-full object-cover rounded-t-3xl"
+            />
+          </div>
+          <div class="p-4">
+            <div>
+              <h2 class="font-bold">tunsia</h2>
+              <p><span class="font-semibold">105$</span> /person</p>
+            </div>
+            <br />
+            <div class="flex justify-between">
+              <p><i class="fa-regular fa-clock text-sky-700"></i> 15 days</p>
+              <button
+                class="bg-sky-500 px-3 rounded-full text-white hover:text-sky-500 hover:bg-white cursor-pointer"
+              >
+                book now <i class="fa-solid fa-arrow-right-long"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col bg-sky-150 shadow-xl rounded-3xl">
+          <div>
+            <img
+              src="./assets/malysia.jpg"
+              alt="malaysia"
+              class="h-70 w-full object-cover rounded-t-3xl"
+            />
+          </div>
+          <div class="p-4">
+            <div>
+              <h2 class="font-bold">malaysia</h2>
+              <p><span class="font-semibold">300$</span> /person</p>
+            </div>
+            <br />
+            <div class="flex justify-between">
+              <p><i class="fa-regular fa-clock text-sky-700"></i> 15 days</p>
+              <button
+                class="bg-sky-500 px-3 rounded-full text-white hover:text-sky-500 hover:bg-white cursor-pointer"
+              >
+                book now <i class="fa-solid fa-arrow-right-long"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col bg-sky-150 shadow-xl rounded-3xl">
+          <div>
+            <img
+              src="./assets/travel.jpg"
+              alt="anther"
+              class="h-70 object-cover rounded-t-3xl w-full"
+            />
+          </div>
+          <div class="p-4">
+            <div>
+              <h2 class="font-bold">anther place</h2>
+              <p><span class="font-semibold">***$</span> /person</p>
+            </div>
+            <br />
+            <div class="flex justify-between">
+              <p><i class="fa-regular fa-clock text-sky-700"></i> 15 days</p>
+              <button
+                class="bg-sky-500 px-3 rounded-full text-white hover:text-sky-500 hover:bg-white cursor-pointer"
+              >
+                book now <i class="fa-solid fa-arrow-right-long"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- servies section -->
+    <div id="serv" class="p-10  flex flex-col gap-20">
+      <div class="flex flex-col items-center justify-center text-center gap-3">
+        <h1 class="text-4xl font-semibold">our services</h1>
+        <p>try a variety of benifts when using our services.</p>
+      </div>
+      <div class="grid lg:grid-cols-4 gap-6">
+        <div
+          class="flex flex-col gap-3 justify-center items-center text-center bg-white p-5 shadow-sm rounded-3xl"
+        >
+          <i class="fa-solid fa-flag text-8xl text-blue-200"></i>
+          <h3 class="font-bold">tailored trip planning</h3>
+          <p class="text-black/60">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Repudiandae, sapiente consequatur. quia. Perferendis nemo vel velit.
+          </p>
+        </div>
+
+        <div
+          class="flex flex-col gap-3 justify-center items-center text-center bg-white p-5 shadow-sm rounded-3xl"
+        >
+          <i class="fa-solid fa-plane text-8xl text-blue-200"></i>
+          <h3 class="font-bold">flight booking</h3>
+          <p class="text-black/60">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Repudiandae, sapiente consequatur. quia. Perferendis nemo vel velit.
+          </p>
+        </div>
+
+        <div
+          class="flex flex-col gap-3 justify-center items-center text-center bg-white p-5 shadow-sm rounded-3xl"
+        >
+          <i class="fa-solid fa-book-open text-8xl text-blue-200"></i>
+          <h3 class="font-bold">guided tours & activities</h3>
+          <p class="text-black/60">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Repudiandae, sapiente consequatur. quia. Perferendis nemo vel velit.
+          </p>
+        </div>
+
+        <div
+          class="flex flex-col gap-3 justify-center items-center text-center bg-white p-5 shadow-sm rounded-3xl"
+        >
+          <i class="fa-solid fa-headphones text-8xl text-blue-200"></i>
+          <h3 class="font-bold">24/15 travel support</h3>
+          <p class="text-black/60">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Repudiandae, sapiente consequatur. quia. Perferendis nemo vel velit.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <div class="p-15 flex justify-center items-center ">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d187133.69248870137!2d5.884960480420392!3d35.87065802392222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f387b394279e8b%3A0x8023394105cb7fb7!2z2KPZiNmE2KfYryDYs9mE2KfZhQ!5e0!3m2!1sar!2sdz!4v1782482018170!5m2!1sar!2sdz"
+      width="800"
+      height="450"
+      style="border: 0"
+      allowfullscreen=""
+      class="rounded-2xl shadow-xl"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+    ></iframe>
+  </div>
+  </div>
+
+  <!-- footer section -->
+  <div class="bg-white p-6">
+    <p class="text-center text-black font-semibold">
+      <i class="fa-regular fa-copyright"></i>All right reserved to best agency
+    </p>
+  </div>
+</html>
